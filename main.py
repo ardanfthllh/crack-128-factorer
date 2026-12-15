@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Crack 128 Big Numbers: fastest Python factorer.
+"""Crack 128 Big Numbers: a fast Python factorer.
 
 Reads one batch file /input/<id>.in (line 1 is N, then N integers X,
 1 <= N <= 128, 2 <= X <= 2^62 - 1) and writes one line per X to
